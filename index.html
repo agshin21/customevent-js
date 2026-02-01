@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="script.js"></script>
+</head>
+<body class="p-8 bg-gray-100">
+    <h2 class="text-2xl font-bold mb-4">Products</h2>
+    <div id="product-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+      <div class="p-4 bg-white shadow rounded">
+        <h3 class="font-bold text-[30px]">iPhone 17 Pro</h3>
+        <img class="scale-[500px]" src="https://www.myimaginestore.com/media/catalog/product/cache/4a48ac28cbb6e9c41470e5be5a6d3043/i/p/iphone_17_pro_cosmic_orange_pdp_image_position_1__en-in_1.jpg" alt="iPhone">
+        <p class="text-[20px]">Price: 3000Azn</p>
+        <button onclick="addProduct('iPhone 17 Pro', 3000)" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add To Cart</button>
+      </div>  
+       <div class="p-4 bg-white shadow rounded">
+        <h3 class="font-bold text-[30px]">MacBook Air</h3>
+        <img src="https://storage.irshad.az/products/resized/qWbC77Vecum7FApy5phrFbdtl4XagrF8rhhbscxJ.webp">
+        <p class="text-[20px]">Price: 2600Azn</p>
+        <button onclick="addProduct('MacBook Air', 2600)" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add To Cart</button>
+      </div>  
+       <div class="p-4 bg-white shadow rounded">
+        <h3 class="font-bold text-[30px]">Xiaomi 17 Pro Max</h3>
+        <img src="https://wondamobile.com/cdn/shop/files/pms_1758612893.86897440.png?v=1758872094" alt="iPhone">
+        <p class="text-[20px]">Price: 2949Azn</p>
+        <button onclick="addProduct('Xiaomi 17 Pro Max', 2949)" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add To Cart</button>
+      </div>  
+    </div>
+
+    <hr class="my-8">
+
+    <h2 class="text-2xl font-bold mb-4">Cart</h2>
+    <div class="bg-white p-4 shadow rounded max-w-md">
+        <ul id="basket-items" class="mb-4 list-disc pl-5">
+            </ul>
+        <button id="complete-order-btn" class="w-full bg-green-500 text-white py-2 rounded hover:bg-green-600">Complete order</button>
+    </div>
+</body>
+</html>
